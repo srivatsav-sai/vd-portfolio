@@ -1163,6 +1163,20 @@
       inset: 0;
     }
 
+    .reel-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      transition: transform 0.5s;
+    }
+
+    .reel-card:hover .reel-thumb img {
+      transform: scale(1.05);
+    }
+
     .reel-emoji {
       position: absolute;
       font-size: 5.5rem;
@@ -1862,11 +1876,10 @@
         style="text-decoration: none; color: inherit;">
         <div class="reel-card reveal">
           <div class="reel-thumb">
-            <div class="reel-bg" style="background:linear-gradient(160deg,#fce8e8 0%,#f5d5e8 50%,#e8d5f5 100%);"></div>
-            <div class="reel-emoji">✨</div>
+            <img src="assets\1st_reel_thumbnail.jpeg" alt="Skincare routine that changed my skin — an honest review">
             <!-- <span class="reel-badge">Viral</span> -->
             <div class="reel-play">▶</div>
-            <div class="reel-views">👁 100K+</div>
+            <!-- <div class="reel-views">👁 100K+</div> -->
           </div>
           <div class="reel-info">
             <div class="reel-title">Skincare routine that changed my skin — an honest review</div>
@@ -1879,11 +1892,10 @@
         style="text-decoration: none; color: inherit;">
         <div class="reel-card reveal">
           <div class="reel-thumb">
-            <div class="reel-bg" style="background:linear-gradient(160deg,#d6e8f0 0%,#e8f0d6 50%,#f0e8d6 100%);"></div>
-            <div class="reel-emoji">🌍</div>
+            <img src="assets\2nd_reel_thumbnail.jpeg" alt="Life as a Masters Student" style="object-position: center top;">
             <!-- <span class="reel-badge">Viral</span> -->
             <div class="reel-play">▶</div>
-            <div class="reel-views">👁 100K+</div>
+            <!-- <div class="reel-views">👁 100K+</div> -->
           </div>
           <div class="reel-info">
             <div class="reel-title">Life as a Masters Student</div>
@@ -1896,11 +1908,10 @@
         style="text-decoration: none; color: inherit;">
         <div class="reel-card reveal">
           <div class="reel-thumb">
-            <div class="reel-bg" style="background:linear-gradient(160deg,#f5e8f0 0%,#ffe8d6 50%,#f0f5e8 100%);"></div>
-            <div class="reel-emoji">💄</div>
+            <img src="assets\3rd_reel_thumbnail.jpeg" alt="I Graduated!!!">
             <!-- <span class="reel-badge">Top Content</span> -->
             <div class="reel-play">▶</div>
-            <div class="reel-views">👁 100K+</div>
+            <!-- <div class="reel-views">👁 100K+</div> -->
           </div>
           <div class="reel-info">
             <div class="reel-title">I Graduated!!!</div>
